@@ -1,1 +1,9 @@
-{ "extends": "astro/tsconfigs/strictest" }
+{
+  "extends": "astro/tsconfigs/strictest",
+  "contentMappers": [
+    {
+      "package": "@astrojs/ts-content-mapper",
+      "extensions": [".astro"]
+    }
+  ]
+}
