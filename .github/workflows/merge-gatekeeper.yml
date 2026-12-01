@@ -15,7 +15,7 @@ jobs:
     permissions:
       checks: read
       statuses: read
-    runs-on: ubuntu-26.04
+    runs-on: ubuntu-slim
     timeout-minutes: 10
 
     steps:
