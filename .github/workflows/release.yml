@@ -66,7 +66,7 @@ jobs:
       deployments: write
     needs: tagpr
     if: ${{ needs.tagpr.outputs.tag != '' }}
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     environment:
       name: Release
       deployment: false

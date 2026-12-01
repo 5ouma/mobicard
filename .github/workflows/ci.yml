@@ -55,7 +55,7 @@ jobs:
     name: 🏞️ Biome Check
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 3
 
     steps:
@@ -74,7 +74,7 @@ jobs:
     name: 🧪 Test
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     environment:
       name: CI
       deployment: false
@@ -111,7 +111,7 @@ jobs:
     name: 🛠️ Build Check
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 3
 
     steps:
