@@ -69,7 +69,7 @@ jobs:
     steps:
       - name: 🔦 Analyze performance
         id: lighthouse
-        uses: treosh/lighthouse-ci-action@12.6.2
+        uses: treosh/lighthouse-ci-action@13.8.0
         with:
           urls: ${{ needs.deploy.outputs.url }}
           runs: 3
