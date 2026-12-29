@@ -96,13 +96,13 @@ jobs:
         run: bun run test:cov
 
       - name: ☂️ Upload coverage
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
       - name: ☂️ Upload test results
         if: ${{ !cancelled() }}
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           report_type: test_results
