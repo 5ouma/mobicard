@@ -8,8 +8,8 @@
     "build": "astro build",
     "build:astrobook": "ASTROBOOK=1 astro build",
     "preview": "astro preview",
-    "check:astro": "astro check",
-    "check:biome": "biome check",
+    "check": "astro check",
+    "lint": "biome check",
     "test": "vitest run",
     "test:update": "vitest run --update",
     "test:cov": "vitest run --coverage"
